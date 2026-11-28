@@ -43,7 +43,7 @@ I've been working with AI since 2020 and never got around to making a GitHub for
 <a href="https://github.com/AlveeeRahman/mr-usage"><img src="assets/icons/mr-usage.png" width="44" height="44" alt="mr-usage icon"></a><br>
 <a href="https://github.com/AlveeeRahman/mr-usage"><b>mr-usage</b></a><br>
 <a href="https://github.com/AlveeeRahman/mr-usage"><img src="https://img.shields.io/badge/Rust-Tauri-191919?style=flat-square&logo=rust&logoColor=white" alt="Rust and Tauri"></a><br>
-<sub>A Rust and Tauri desktop app that shows what is left on nine paid APIs, with keys kept in the OS keystore.</sub>
+<sub>A Rust and Tauri desktop app that shows what is left on 44 paid API providers, with keys kept in the OS keystore.</sub>
 </td>
 <td width="50%" align="center" valign="top" colspan="3">
 <a href="https://github.com/AlveeeRahman/llm-dogfight"><img src="assets/icons/llm-dogfight.png" width="44" height="44" alt="llm-dogfight icon"></a><br>
