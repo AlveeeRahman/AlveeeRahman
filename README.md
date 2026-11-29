@@ -63,7 +63,7 @@ I've been working with AI since 2020 and never got around to making a GitHub for
 <a href="https://github.com/AlveeeRahman/WhatAreYouSaying"><img src="assets/icons/whatareyousaying.png" width="44" height="44" alt="WhatAreYouSaying icon"></a><br>
 <a href="https://github.com/AlveeeRahman/WhatAreYouSaying"><b>WhatAreYouSaying</b></a><br>
 <a href="https://github.com/AlveeeRahman/WhatAreYouSaying"><img src="https://img.shields.io/badge/PyTorch-speech_XAI-191919?style=flat-square&logo=pytorch&logoColor=EE4C2C" alt="PyTorch speech XAI"></a><br>
-<sub>Shows which 100 ms of audio a speech-to-text model used for each word, and whether that audio was clean or noisy, by erasing the audio patch by patch. Two callable tools, sound-token and aud-cam. Whisper, Moonshine, and vLLM or llama.cpp servers.</sub>
+<sub>Shows which 100 ms of audio a speech-to-text model used for each word, and whether that audio was clean or noisy, by erasing the audio patch by patch. Two callable tools, sound-token and aud-cam. Whisper, Moonshine, and vLLM or llama.cpp servers.</sub><br><sub><a href="https://buildforpeople.dev/docs/whatareyousaying/">Docs</a> · <a href="https://buildforpeople.dev/p/ways">Listing</a></sub>
 </td>
 </tr>
 </table>
@@ -121,6 +121,8 @@ Four of my own, still in active development.
 <td><a href="https://tigerocr.buildforpeople.dev"><b>TigerOCR</b></a><br><sub>Hosted GPU OCR that turns PDFs and images into clean Markdown, as a remote MCP server and REST API.</sub></td>
 </tr>
 </table>
+
+Free in your browser: [Learn Linux](https://buildforpeople.dev/learn/linux), a practice terminal with lessons that follow Ubuntu's beginner tutorial, then AI and quantum lessons for kids, processes, networks and real-time Linux. Nothing you type leaves the page.
 
 ## How I work with Claude
 
