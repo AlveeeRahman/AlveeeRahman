@@ -122,6 +122,20 @@ Four of my own, still in active development.
 </tr>
 </table>
 
+## Writing
+
+I write guides on BuildForPeople as Mr Pirate. These are the ones to start with.
+
+- 🔐 [Mr Pirate's anyone-can-follow security practices](https://buildforpeople.dev/articles/mr-pirate-security-practices): the checklist I follow myself, with what it costs per year.
+- 🛡️ [Open-source security tools](https://buildforpeople.dev/articles/open-source-security-tools-guide) for passwords, encryption and firewalls.
+- 🤖 [Open-source AI software](https://buildforpeople.dev/articles/open-source-ai-software-guide): chatbots, image generators and transcription you can run yourself.
+- 🎬 [Open-source media software](https://buildforpeople.dev/articles/open-source-video-software-guide) for video, images and audio.
+- 📴 [How to check if an offline app really keeps your data on your device](https://buildforpeople.dev/articles/how-to-check-if-an-app-is-really-offline)
+- 🔍 [Open source vs closed source privacy apps](https://buildforpeople.dev/articles/open-source-vs-closed-source-privacy-apps): what you can and can't verify.
+- 💾 [Local alternatives to cloud apps](https://buildforpeople.dev/articles/local-alternatives-to-cloud-apps) for notes, photos, audio and passwords.
+
+Every article is listed at [buildforpeople.dev/articles](https://buildforpeople.dev/articles).
+
 ## How I work with Claude
 
 <p>
