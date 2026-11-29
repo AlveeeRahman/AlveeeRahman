@@ -23,19 +23,19 @@ I've been working with AI since 2020 and never got around to making a GitHub for
 <a href="https://github.com/AlveeeRahman/research-hound"><img src="assets/icons/research-hound.png" width="44" height="44" alt="research-hound icon"></a><br>
 <a href="https://github.com/AlveeeRahman/research-hound"><b>research-hound</b></a><br>
 <a href="https://github.com/AlveeeRahman/research-hound"><img src="https://img.shields.io/badge/Claude_Code-skill-191919?style=flat-square&logo=claude&logoColor=D97757" alt="Claude Code skill"></a><br>
-<sub>A five-stage research workflow for Claude Code, with 21 scripts that check citations and claims instead of trusting the model.</sub>
+<sub>A five-stage research workflow for Claude Code, with 21 scripts that check citations and claims instead of trusting the model.</sub><br><sub><a href="https://alveeerahman.github.io/research-hound/">Docs</a> · <a href="https://buildforpeople.dev/p/research-hound">Listing</a></sub>
 </td>
 <td width="33%" align="center" valign="top" colspan="2">
 <a href="https://github.com/AlveeeRahman/skill-vision"><img src="assets/icons/skill-vision.png" width="44" height="44" alt="skill-vision icon"></a><br>
 <a href="https://github.com/AlveeeRahman/skill-vision"><b>skill-vision</b></a><br>
 <a href="https://github.com/AlveeeRahman/skill-vision"><img src="https://img.shields.io/badge/Claude_Code-skill-191919?style=flat-square&logo=claude&logoColor=D97757" alt="Claude Code skill"></a><br>
-<sub>Validates Claude Agent Skills for spec conformance, quality and security, and counts the context tokens each one costs.</sub>
+<sub>Validates Claude Agent Skills for spec conformance, quality and security, and counts the context tokens each one costs.</sub><br><sub><a href="https://alveeerahman.github.io/skill-vision/">Docs</a> · <a href="https://buildforpeople.dev/p/skill-vision">Listing</a></sub>
 </td>
 <td width="33%" align="center" valign="top" colspan="2">
 <a href="https://github.com/AlveeeRahman/agent-oracle"><img src="assets/icons/agent-oracle.png" width="44" height="44" alt="agent-oracle icon"></a><br>
 <a href="https://github.com/AlveeeRahman/agent-oracle"><b>agent-oracle</b></a><br>
 <a href="https://github.com/AlveeeRahman/agent-oracle"><img src="https://img.shields.io/badge/Claude_Code-skill-191919?style=flat-square&logo=claude&logoColor=D97757" alt="Claude Code skill"></a><br>
-<sub>Decides how an agent system should be built before it runs, from the number of agents to what gets locked down.</sub>
+<sub>Decides how an agent system should be built before it runs, from the number of agents to what gets locked down.</sub><br><sub><a href="https://alveeerahman.github.io/agent-oracle/">Docs</a> · <a href="https://buildforpeople.dev/p/agent-oracle">Listing</a></sub>
 </td>
 </tr>
 <tr>
@@ -43,13 +43,13 @@ I've been working with AI since 2020 and never got around to making a GitHub for
 <a href="https://github.com/AlveeeRahman/mr-usage"><img src="assets/icons/mr-usage.png" width="44" height="44" alt="mr-usage icon"></a><br>
 <a href="https://github.com/AlveeeRahman/mr-usage"><b>mr-usage</b></a><br>
 <a href="https://github.com/AlveeeRahman/mr-usage"><img src="https://img.shields.io/badge/Rust-Tauri-191919?style=flat-square&logo=rust&logoColor=white" alt="Rust and Tauri"></a><br>
-<sub>A Rust and Tauri desktop app that shows what is left on 44 paid API providers, with keys kept in the OS keystore.</sub>
+<sub>A Rust and Tauri desktop app that shows what is left on 44 paid API providers, with keys kept in the OS keystore.</sub><br><sub><a href="https://alveeerahman.github.io/mr-usage/">Docs</a> · <a href="https://buildforpeople.dev/p/mr-usage">Listing</a></sub>
 </td>
 <td width="50%" align="center" valign="top" colspan="3">
 <a href="https://github.com/AlveeeRahman/llm-dogfight"><img src="assets/icons/llm-dogfight.png" width="44" height="44" alt="llm-dogfight icon"></a><br>
 <a href="https://github.com/AlveeeRahman/llm-dogfight"><b>llm-dogfight</b></a><br>
 <a href="https://github.com/AlveeeRahman/llm-dogfight"><img src="https://img.shields.io/badge/Terminal-game-191919?style=flat-square&logo=gnometerminal&logoColor=white" alt="Terminal game"></a><br>
-<sub>Two small local language models command rival saucer fleets in your terminal while a genetic algorithm evolves their tactics.</sub>
+<sub>Two small local language models command rival saucer fleets in your terminal while a genetic algorithm evolves their tactics.</sub><br><sub><a href="https://alveeerahman.github.io/llm-dogfight/">Docs</a> · <a href="https://buildforpeople.dev/p/llm-dogfight">Listing</a></sub>
 </td>
 </tr>
 <tr>
@@ -57,7 +57,7 @@ I've been working with AI since 2020 and never got around to making a GitHub for
 <a href="https://github.com/AlveeeRahman/OpenCarMind"><img src="assets/icons/opencarmind.png" width="44" height="44" alt="OpenCarMind icon"></a><br>
 <a href="https://github.com/AlveeeRahman/OpenCarMind"><b>OpenCarMind</b></a><br>
 <a href="https://github.com/AlveeeRahman/OpenCarMind"><img src="https://img.shields.io/badge/ESP32--S3-firmware-191919?style=flat-square&logo=espressif&logoColor=white" alt="ESP32-S3 firmware"></a> <a href="https://github.com/AlveeeRahman/OpenCarMind/releases/tag/edgeos-2.1.0"><img src="https://img.shields.io/badge/ESP32--S31-EdgeOS-191919?style=flat-square&logo=espressif&logoColor=white" alt="ESP32-S31 EdgeOS"></a><br>
-<sub>A car logger with an on-chip neural network for the ESP32-S3 and the early-access ESP-Mosaico (ESP32-S31), plus a desktop app for Windows, macOS and Linux.</sub>
+<sub>A car logger with an on-chip neural network for the ESP32-S3 and the early-access ESP-Mosaico (ESP32-S31), plus a desktop app for Windows, macOS and Linux.</sub><br><sub><a href="https://buildforpeople.dev/docs/opencarmind/">Docs</a> · <a href="https://buildforpeople.dev/opencarmind">Project page</a></sub>
 </td>
 <td width="50%" align="center" valign="top" colspan="3">
 <a href="https://github.com/AlveeeRahman/WhatAreYouSaying"><img src="assets/icons/whatareyousaying.png" width="44" height="44" alt="WhatAreYouSaying icon"></a><br>
@@ -118,7 +118,7 @@ Four of my own, still in active development.
 </tr>
 <tr>
 <td width="74" align="center"><a href="https://tigerocr.buildforpeople.dev"><img src="assets/icons/tigerocr.png" width="48" height="48" alt="TigerOCR icon"></a></td>
-<td><a href="https://tigerocr.buildforpeople.dev"><b>TigerOCR</b></a><br><sub>Hosted GPU OCR that turns PDFs and images into clean Markdown, as a remote MCP server and REST API.</sub></td>
+<td><a href="https://tigerocr.buildforpeople.dev"><b>TigerOCR</b></a><br><sub>Hosted GPU OCR that turns PDFs and images into clean Markdown, as a remote MCP server and REST API.</sub><br><sub><a href="https://buildforpeople.dev/p/tigerocr">Listing</a></sub></td>
 </tr>
 </table>
 
@@ -178,4 +178,4 @@ Everything on GitHub stays free. If it saved you time, these are the ways to giv
 
 ## Find me
 
-[BuildForPeople](https://buildforpeople.dev) · [LinkedIn](https://www.linkedin.com/in/alvieee/) · [Google Scholar](https://scholar.google.com/citations?user=wRWUQQYAAAAJ)
+[BuildForPeople](https://buildforpeople.dev) · [Articles](https://buildforpeople.dev/articles) · [LinkedIn](https://www.linkedin.com/in/alvieee/) · [Google Scholar](https://scholar.google.com/citations?user=wRWUQQYAAAAJ)
