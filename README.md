@@ -69,7 +69,7 @@ I've been working with AI since 2020 and never got around to making a GitHub for
 <a href="https://github.com/AlveeeRahman/AliasZero"><img src="assets/icons/aliaszero.png" width="44" height="44" alt="AliasZero icon"></a><br>
 <a href="https://github.com/AlveeeRahman/AliasZero"><b>AliasZero</b></a><br>
 <a href="https://github.com/AlveeeRahman/AliasZero"><img src="https://img.shields.io/badge/Go-mail_relay-191919?style=flat-square&logo=go&logoColor=00ADD8" alt="Go mail relay"></a> <a href="https://github.com/AlveeeRahman/AliasZero/releases/latest"><img src="https://img.shields.io/badge/v1.5-live-191919?style=flat-square&logoColor=white" alt="v1.5, live"></a><br>
-<sub>Live since v1.5, and it carries the support mail for buildforpeople.dev. Answer support@ mail from your own Gmail, Proton, Outlook or iCloud inbox while customers only ever see the support address. A Go server and a Cloudflare Email Worker, with contact-form clients for Go, TypeScript and Python.</sub><br><sub><a href="https://github.com/AlveeeRahman/AliasZero/blob/main/docs/SETUP.md">Docs</a> · <a href="https://github.com/AlveeeRahman/AliasZero">Repo</a></sub>
+<sub>Live since v1.5, and it carries the support mail for buildforpeople.dev. Answer support@ mail from your own Gmail, Proton, Outlook or iCloud inbox while customers only ever see the support address. A Go server and a Cloudflare Email Worker, with contact-form clients for Go, TypeScript and Python.</sub><br><sub><a href="https://github.com/AlveeeRahman/AliasZero/blob/main/docs/SETUP.md">Docs</a> · <a href="https://github.com/AlveeeRahman/AliasZero">Repo</a> · <a href="https://buildforpeople.dev/p/aliaszero">AliasZero</a></sub>
 </td>
 </tr>
 </table>
@@ -129,6 +129,8 @@ Four of my own, still in active development.
 </table>
 
 Free in your browser: [Learn Linux](https://buildforpeople.dev/learn/linux), a practice terminal with lessons that follow Ubuntu's beginner tutorial, then AI and quantum lessons for kids, processes, networks and real-time Linux. Nothing you type leaves the page.
+
+Also on the site: [soft-bot](https://buildforpeople.dev/p/soft-bot), the helper that answers which free tool fits a job from checked listings, with a guide for building one for your own website.
 
 ## How I work with Claude
 
