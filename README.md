@@ -175,7 +175,7 @@ Everything on GitHub stays free. If it saved you time, these are the ways to giv
 
 <p align="center">
 <a href="https://github.com/AlveeeRahman?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/AlveeeRahman?style=for-the-badge&logo=github&label=Total%20stars%20on%20my%20public%20repos&color=191919" alt="Total stars across my public repositories"></a><br>
-<img src="assets/star-goal.svg" width="480" alt="Progress bar toward the goal of 1,000 stars">
+<img src="https://star-goal.alve-r-akash.workers.dev/" width="480" alt="Live progress bar toward the goal of 1,000 stars across my public repositories">
 </p>
 
 <p align="center"><sub>The goal is 1,000 stars across all my public repositories.</sub></p>
