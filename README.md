@@ -173,6 +173,13 @@ My Claude Code sessions run in the cloud with a short rulebook that Claude reads
 
 Everything on GitHub stays free. If it saved you time, these are the ways to give some back, as listed on [buildforpeople.dev/support](https://buildforpeople.dev/support).
 
+<p align="center">
+<a href="https://github.com/AlveeeRahman?tab=repositories&sort=stargazers"><img src="https://img.shields.io/github/stars/AlveeeRahman?style=for-the-badge&logo=github&label=Total%20stars%20on%20my%20public%20repos&color=191919" alt="Total stars across my public repositories"></a><br>
+<img src="assets/star-goal.svg" width="480" alt="Progress bar toward the goal of 1,000 stars">
+</p>
+
+<p align="center"><sub>The goal is 1,000 stars across all my public repositories.</sub></p>
+
 - 💜 **GitHub Sponsors:** opening soon. Until then, following me on GitHub or starring a repository helps.
 - 🛍️ **Buy a pack:** sales pay for the free versions. See [Products](#products) above.
 - ⭐ **Free:** star a repository, share a project with someone who would use it, or open an issue when something breaks. Bug reports with steps to reproduce are worth a lot.
