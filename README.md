@@ -76,7 +76,7 @@ I've been working with AI since 2020 and never got around to making a GitHub for
 
 <sub>NVIDIA SkillSpector scans the three skills on every push, and each ships with a <code>.skillspector-baseline.yaml</code> that names every suppressed finding and why.</sub>
 
-## Honours
+## IEEE Honours
 
 <p align="center">
   <img src="assets/honors/ribbon-rack.png" width="320" alt="Ribbon rack for six IEEE honours, in order of precedence">
