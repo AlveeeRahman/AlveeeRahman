@@ -189,6 +189,27 @@ Everything on GitHub stays free. If it saved you time, these are the ways to giv
 
 <a href="https://scholar.google.com/citations?user=wRWUQQYAAAAJ"><img src="assets/scholar.png" alt="Google Scholar as of October 2026: 37 citations, h-index 4. Citations per year: 4 in 2023, 5 in 2024, 15 in 2025, 13 in 2026." width="100%"></a>
 
+## Honours
+
+<p align="center">
+  <img src="assets/honors/ribbon-rack.png" width="460" alt="Ribbon rack for six IEEE honours, in order of precedence">
+</p>
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><img src="assets/honors/volt-graduate.png" height="110" alt="IEEE Volunteer Leadership Training graduate badge"><br><b>VoLT Graduate</b><br><sub>IEEE Volunteer Leadership Training, class of 2023</sub></td>
+<td width="33%" align="center" valign="top"><img src="assets/honors/published-author.png" height="110" alt="IEEE Published Author badge"><br><b>Published Author</b><br><sub>Peer-reviewed IEEE papers, claimed on my profile</sub></td>
+<td width="33%" align="center" valign="top"><img src="assets/honors/ieee-move-10.png" height="110" alt="IEEE MOVE 10 Year Anniversary badge"><br><b>IEEE MOVE 10 Years</b><br><sub>Anniversary challenge for IEEE's disaster relief trucks</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><img src="assets/honors/sustainability-renew.png" height="110" alt="IEEE Sustainability RENEW badge"><br><b>Sustainability: RENEW</b><br><sub>IEEE sustainability challenge, Sections Congress edition</sub></td>
+<td width="33%" align="center" valign="top"><img src="assets/honors/ieee-day-2026.png" height="110" alt="2026 IEEE Day Celebration Challenge badge"><br><b>IEEE Day 2026</b><br><sub>The 2026 IEEE Day Celebration Challenge</sub></td>
+<td width="33%" align="center" valign="top"><img src="assets/honors/puzzler-platinum.png" height="110" alt="IEEE Puzzler Quest Level 4 Platinum badge"><br><b>Puzzler Quest: Platinum</b><br><sub>Level 4 of the IEEE Puzzlers maths quest</sub></td>
+</tr>
+</table>
+
+<sub>All six were earned on IEEE Collabratec. The ribbons follow the same order as the medals, with leadership first.</sub>
+
 ## Find me
 
 [BuildForPeople](https://buildforpeople.dev) · [Articles](https://buildforpeople.dev/articles) · [LinkedIn](https://www.linkedin.com/in/alvieee/) · [Google Scholar](https://scholar.google.com/citations?user=wRWUQQYAAAAJ)
