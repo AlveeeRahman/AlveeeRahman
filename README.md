@@ -76,6 +76,27 @@ I've been working with AI since 2020 and never got around to making a GitHub for
 
 <sub>NVIDIA SkillSpector scans the three skills on every push, and each ships with a <code>.skillspector-baseline.yaml</code> that names every suppressed finding and why.</sub>
 
+## IEEE Honours
+
+<p align="center">
+  <img src="assets/honors/ribbon-rack.png" width="320" alt="Ribbon rack for six IEEE honours, in order of precedence">
+</p>
+
+<table>
+<tr>
+<td width="33%" align="center" valign="top"><img src="assets/honors/volt-graduate.png" height="72" alt="IEEE Volunteer Leadership Training graduate badge"><br><b>VoLT Graduate</b><br><sub>IEEE Volunteer Leadership Training, class of 2023</sub></td>
+<td width="33%" align="center" valign="top"><img src="assets/honors/published-author.png" height="72" alt="IEEE Published Author badge"><br><b>Published Author</b><br><sub>Peer-reviewed IEEE papers, claimed on my profile</sub></td>
+<td width="33%" align="center" valign="top"><img src="assets/honors/ieee-move-10.png" height="72" alt="IEEE MOVE 10 Year Anniversary badge"><br><b>IEEE MOVE 10 Years</b><br><sub>Anniversary challenge for IEEE's disaster relief trucks</sub></td>
+</tr>
+<tr>
+<td width="33%" align="center" valign="top"><img src="assets/honors/sustainability-renew.png" height="72" alt="IEEE Sustainability RENEW badge"><br><b>Sustainability: RENEW</b><br><sub>IEEE sustainability challenge, Sections Congress edition</sub></td>
+<td width="33%" align="center" valign="top"><img src="assets/honors/ieee-day-2026.png" height="72" alt="2026 IEEE Day Celebration Challenge badge"><br><b>IEEE Day 2026</b><br><sub>The 2026 IEEE Day Celebration Challenge</sub></td>
+<td width="33%" align="center" valign="top"><img src="assets/honors/puzzler-platinum.png" height="72" alt="IEEE Puzzler Quest Level 4 Platinum badge"><br><b>Puzzler Quest: Platinum</b><br><sub>Level 4 of the IEEE Puzzlers maths quest</sub></td>
+</tr>
+</table>
+
+<sub>All six were earned on IEEE Collabratec. The ribbons follow the same order as the medals, with leadership first.</sub>
+
 ## Products
 
 One-time prices in US dollars, before sales tax. All four are on sale through Gumroad, with a 14-day refund on every pack.
