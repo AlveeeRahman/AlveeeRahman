@@ -1,0 +1,7 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="480" height="40" viewBox="0 0 480 40" role="img" aria-label="Progress bar toward the goal of 1,000 stars.">
+  <title>Progress toward 1,000 stars</title>
+  <rect x="0" y="6" width="480" height="14" rx="7" fill="#8b949e" fill-opacity="0.3"/>
+  <rect x="0" y="6" width="10" height="14" rx="5" fill="#D97757"/>
+  <text x="0" y="36" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e">0</text>
+  <text x="480" y="36" font-family="-apple-system, Segoe UI, Helvetica, Arial, sans-serif" font-size="11" fill="#8b949e" text-anchor="end">1,000 stars</text>
+</svg>
