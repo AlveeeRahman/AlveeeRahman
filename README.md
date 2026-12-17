@@ -79,7 +79,7 @@ I've been working with AI since 2020 and never got around to making a GitHub for
 ## IEEE Honours
 
 <p align="center">
-  <img src="assets/honors/ribbon-rack.png" width="430" alt="Ribbon rack for eight IEEE honours, in order of precedence">
+  <img src="assets/honors/ribbon-rack-8.png" width="430" alt="Ribbon rack for eight IEEE honours, in order of precedence">
 </p>
 
 <table>
