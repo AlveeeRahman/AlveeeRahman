@@ -69,7 +69,7 @@ I've been working with AI since 2020 and never got around to making a GitHub for
 <a href="https://github.com/AlveeeRahman/AliasZero"><img src="assets/icons/aliaszero.png" width="44" height="44" alt="AliasZero icon"></a><br>
 <a href="https://github.com/AlveeeRahman/AliasZero"><b>AliasZero</b></a><br>
 <a href="https://github.com/AlveeeRahman/AliasZero"><img src="https://img.shields.io/badge/Go-mail_relay-191919?style=flat-square&logo=go&logoColor=00ADD8" alt="Go mail relay"></a> <a href="https://github.com/AlveeeRahman/AliasZero/releases/latest"><img src="https://img.shields.io/badge/v2.0-live-191919?style=flat-square&logoColor=white" alt="v2.0, live"></a><br>
-<sub>Answer support@ mail from your Gmail, Proton, Outlook or iCloud inbox while customers only see the support address. 2.0 can send mail itself.</sub><br><sub><a href="https://alveeerahman.github.io/AliasZero/docs/version-2.html">What's new in 2.0</a> · <a href="https://github.com/AlveeeRahman/AliasZero/blob/main/docs/SETUP.md">Docs</a> · <a href="https://github.com/AlveeeRahman/AliasZero">Repo</a></sub>
+<sub>Answer mail to support@, founder@ or any address you add from your own Gmail, Proton, Outlook or iCloud inbox. 2.0 can send mail itself.</sub><br><sub><a href="https://alveeerahman.github.io/AliasZero/docs/version-2.html">What's new in 2.0</a> · <a href="https://github.com/AlveeeRahman/AliasZero/blob/main/docs/SETUP.md">Docs</a> · <a href="https://github.com/AlveeeRahman/AliasZero">Repo</a></sub>
 </td>
 </tr>
 </table>
