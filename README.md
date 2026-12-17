@@ -130,7 +130,7 @@ One-time prices in US dollars, before sales tax. All four are on sale through Gu
 
 ## In the works
 
-Four of my own, still in active development.
+Six of my own, still in active development.
 
 <table>
 <tr>
@@ -149,9 +149,15 @@ Four of my own, still in active development.
 <td width="74" align="center"><a href="https://tigerocr.buildforpeople.dev"><img src="assets/icons/tigerocr.png" width="48" height="48" alt="TigerOCR icon"></a></td>
 <td><a href="https://tigerocr.buildforpeople.dev"><b>TigerOCR</b></a><br><sub>Hosted GPU OCR that turns PDFs and images into clean Markdown, as a remote MCP server and REST API.</sub><br><sub><a href="https://buildforpeople.dev/p/tigerocr">Listing</a></sub></td>
 </tr>
+<tr>
+<td width="74" align="center"><a href="https://buildforpeople.dev/p/soft-bot"><img src="assets/icons/soft-bot.png" width="48" height="48" alt="soft-bot icon"></a></td>
+<td><a href="https://buildforpeople.dev/p/soft-bot"><b>soft-bot</b></a><br><sub>A helper that answers which free tool fits a job from checked listings, with a guide for building one for your own website.</sub></td>
+</tr>
+<tr>
+<td width="74" align="center"><a href="https://buildforpeople.dev/learn/linux"><img src="assets/icons/learn-linux.png" width="48" height="48" alt="Learn Linux icon"></a></td>
+<td><a href="https://buildforpeople.dev/learn/linux"><b>Learn Linux</b></a><br><sub>Free in your browser. A practice terminal with lessons that follow Ubuntu's beginner tutorial, then processes, networks, real-time Linux, and AI and quantum lessons for kids. Nothing you type leaves the page.</sub></td>
+</tr>
 </table>
-
-Free in your browser: [Learn Linux](https://buildforpeople.dev/learn/linux), a practice terminal with lessons that follow Ubuntu's beginner tutorial, then AI and quantum lessons for kids, processes, networks and real-time Linux. Nothing you type leaves the page.
 
 ## Writing
 
