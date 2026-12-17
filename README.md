@@ -105,24 +105,10 @@ One-time prices in US dollars, before sales tax. All four are on sale through Gu
 
 <table>
 <tr>
-<td width="62" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/tiers/glassvgl-comp-dark.png"><img src="assets/icons/tiers/glassvgl-comp.png" width="36" height="36" alt=""></picture></td>
-<td><a href="https://buildforpeople.dev/glassvgl"><b>GlassVGL.comp</b></a><br><sub>Liquid glass for the LVGL app you already have</sub></td>
-<td align="right"><b>$3.99</b></td>
-</tr>
-<tr>
-<td width="62" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/tiers/glassvgl-icons-dark.png"><img src="assets/icons/tiers/glassvgl-icons.png" width="36" height="36" alt=""></picture></td>
-<td><a href="https://buildforpeople.dev/glassvgl"><b>GlassVGL Icons</b></a><br><sub>A frosted-glass icon theme for Linux desktops, in light and dark</sub></td>
-<td align="right"><b>$8.99</b></td>
-</tr>
-<tr>
-<td width="62" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/tiers/glassvgl-edge-gui-dark.png"><img src="assets/icons/tiers/glassvgl-edge-gui.png" width="36" height="36" alt=""></picture></td>
-<td><a href="https://buildforpeople.dev/glassvgl"><b>GlassVGL Edge GUI</b></a><br><sub>The LVGL glass theme, royalty-free in your own products</sub></td>
-<td align="right"><b>$12.99</b></td>
-</tr>
-<tr>
-<td width="62" align="center"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/tiers/glassvgl-desktop-dark.png"><img src="assets/icons/tiers/glassvgl-desktop.png" width="36" height="36" alt=""></picture></td>
-<td><a href="https://buildforpeople.dev/glassvgl"><b>GlassVGL Desktop</b></a><br><sub>Frosted glass for your whole GNOME desktop, light and dark. Linux only.</sub></td>
-<td align="right"><b>$19.99</b></td>
+<td width="25%" align="center" valign="top"><a href="https://buildforpeople.dev/glassvgl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/tiers/glassvgl-comp-dark.png"><img src="assets/icons/tiers/glassvgl-comp.png" height="64" alt="GlassVGL.comp icon"></picture></a><br><a href="https://buildforpeople.dev/glassvgl"><b>GlassVGL.comp</b></a><br><sub>Liquid glass for the LVGL app you already have</sub><br><b>$3.99</b></td>
+<td width="25%" align="center" valign="top"><a href="https://buildforpeople.dev/glassvgl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/tiers/glassvgl-icons-dark.png"><img src="assets/icons/tiers/glassvgl-icons.png" height="64" alt="GlassVGL Icons icon"></picture></a><br><a href="https://buildforpeople.dev/glassvgl"><b>GlassVGL Icons</b></a><br><sub>A frosted-glass icon theme for Linux desktops, in light and dark</sub><br><b>$8.99</b></td>
+<td width="25%" align="center" valign="top"><a href="https://buildforpeople.dev/glassvgl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/tiers/glassvgl-edge-gui-dark.png"><img src="assets/icons/tiers/glassvgl-edge-gui.png" height="64" alt="GlassVGL Edge GUI icon"></picture></a><br><a href="https://buildforpeople.dev/glassvgl"><b>GlassVGL Edge GUI</b></a><br><sub>The LVGL glass theme, royalty-free in your own products</sub><br><b>$12.99</b></td>
+<td width="25%" align="center" valign="top"><a href="https://buildforpeople.dev/glassvgl"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/icons/tiers/glassvgl-desktop-dark.png"><img src="assets/icons/tiers/glassvgl-desktop.png" height="64" alt="GlassVGL Desktop icon"></picture></a><br><a href="https://buildforpeople.dev/glassvgl"><b>GlassVGL Desktop</b></a><br><sub>Frosted glass for your whole GNOME desktop, light and dark. Linux only.</sub><br><b>$19.99</b></td>
 </tr>
 </table>
 
