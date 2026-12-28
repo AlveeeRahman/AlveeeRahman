@@ -120,8 +120,8 @@ Six of my own, still in active development.
 
 <table>
 <tr>
-<td width="74" align="center"><a href="https://buildforpeople.dev/lighteda"><img src="assets/icons/light-eda.png" width="48" height="48" alt="LightEDA icon"></a></td>
-<td><a href="https://buildforpeople.dev/lighteda"><b>LightEDA</b></a><br><sub>A Rust and Tauri desktop IDE, now in alpha, that builds and flashes ESP32 and Arduino firmware and runs the open-source FPGA flow, with an on-device assistant. The Pro waitlist is open.</sub></td>
+<td width="74" align="center"><img src="assets/icons/light-eda.png" width="48" height="48" alt="LightEDA icon"></td>
+<td><b>LightEDA</b><br><sub>A Rust and Tauri desktop IDE, now in alpha, that builds and flashes ESP32 and Arduino firmware and runs the open-source FPGA flow, with an on-device assistant. The Pro waitlist is open.</sub></td>
 </tr>
 <tr>
 <td width="74" align="center"><img src="assets/icons/murasaki.png" width="48" height="48" alt="Murasaki icon"></td>
